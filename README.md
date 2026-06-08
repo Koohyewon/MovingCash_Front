@@ -1,4 +1,4 @@
-# MovingCash — 포트폴리오
+# MovingCash
 
 ---
 
